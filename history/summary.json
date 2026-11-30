@@ -250,21 +250,21 @@
     "url": "https://data.bbmri.cz",
     "icon": "https://icons.duckduckgo.com/ip3/data.bbmri.cz.ico",
     "slug": "bbmri-cz-data-catalogue",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
-    "time": 1051,
-    "timeDay": 1458,
-    "timeWeek": 1408,
-    "timeMonth": 1284,
+    "time": 1050,
+    "timeDay": 1206,
+    "timeWeek": 1351,
+    "timeMonth": 1274,
     "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-02-11": 40,
       "2026-03-28": 29,
-      "2026-11-30": 1
+      "2026-11-30": 8
     }
   }
 ]
