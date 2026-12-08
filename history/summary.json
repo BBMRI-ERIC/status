@@ -4,17 +4,17 @@
     "url": "https://www.bbmri-eric.eu",
     "icon": "https://icons.duckduckgo.com/ip3/www.bbmri-eric.eu.ico",
     "slug": "bbmri-eric",
-    "status": "down",
+    "status": "up",
     "uptime": "98.55%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
-    "time": 2620,
-    "timeDay": 28127,
-    "timeWeek": 11813,
-    "timeMonth": 4506,
-    "timeYear": 2767,
+    "time": 2624,
+    "timeDay": 20712,
+    "timeWeek": 11220,
+    "timeMonth": 4548,
+    "timeYear": 2775,
     "dailyMinutesDown": {
       "2026-01-13": 22,
       "2026-01-19": 15,
@@ -31,7 +31,7 @@
       "2026-07-24": 32,
       "2026-07-27": 25,
       "2026-10-22": 54,
-      "2026-12-08": 0
+      "2026-12-08": 2
     }
   },
   {
