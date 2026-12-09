@@ -6,15 +6,15 @@
     "slug": "bbmri-eric",
     "status": "up",
     "uptime": "98.55%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
-    "time": 2644,
+    "time": 2646,
     "timeDay": 8653,
     "timeWeek": 11570,
     "timeMonth": 4960,
-    "timeYear": 2812,
+    "timeYear": 2813,
     "dailyMinutesDown": {
       "2026-01-13": 22,
       "2026-01-19": 15,
@@ -31,7 +31,7 @@
       "2026-07-24": 32,
       "2026-07-27": 25,
       "2026-10-22": 54,
-      "2026-12-09": 3
+      "2026-12-09": 0
     }
   },
   {
@@ -154,7 +154,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/locator.bbmri-eric.eu.ico",
     "slug": "locator",
     "status": "up",
-    "uptime": "92.64%",
+    "uptime": "92.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
