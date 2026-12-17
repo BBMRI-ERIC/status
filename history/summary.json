@@ -84,20 +84,20 @@
     "url": "https://helpdesk.bbmri-eric.eu/RT",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.bbmri-eric.eu.ico",
     "slug": "helpdesk",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
-    "time": 935,
-    "timeDay": 557,
-    "timeWeek": 858,
-    "timeMonth": 780,
+    "time": 934,
+    "timeDay": 713,
+    "timeWeek": 860,
+    "timeMonth": 783,
     "timeYear": 938,
     "dailyMinutesDown": {
       "2025-12-22": 54,
-      "2026-12-17": 0
+      "2026-12-17": 9
     }
   },
   {
@@ -216,13 +216,13 @@
     "url": "https://samplelocator.bbmri.de",
     "icon": "https://icons.duckduckgo.com/ip3/samplelocator.bbmri.de.ico",
     "slug": "bbmri-de-sample-locator",
-    "status": "up",
+    "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
-    "time": 1126,
+    "time": 1127,
     "timeDay": 1402,
     "timeWeek": 1091,
     "timeMonth": 931,
@@ -241,7 +241,8 @@
       "2026-07-05": 23,
       "2026-07-21": 64,
       "2026-09-11": 17,
-      "2026-10-13": 50
+      "2026-10-13": 50,
+      "2026-12-17": 0
     }
   },
   {
