@@ -104,9 +104,9 @@
     "url": "https://login.aai.lifescience-ri.eu/oidc/.well-known/openid-configuration",
     "icon": "https://lifescience-ri.eu/fileadmin/lifescience-ri/media/Images/login-grey-wide.jpg.png",
     "slug": "life-science-login",
-    "status": "up",
+    "status": "down",
     "uptime": "99.43%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
@@ -118,7 +118,8 @@
     "dailyMinutesDown": {
       "2026-03-05": 26,
       "2026-03-16": 30,
-      "2026-08-12": 25
+      "2026-08-12": 25,
+      "2026-12-18": 0
     }
   },
   {
@@ -152,7 +153,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/locator.bbmri-eric.eu.ico",
     "slug": "locator",
     "status": "up",
-    "uptime": "92.74%",
+    "uptime": "92.75%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -217,9 +218,9 @@
     "slug": "bbmri-de-sample-locator",
     "status": "up",
     "uptime": "99.37%",
-    "uptimeDay": "98.45%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.84%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.87%",
     "time": 1125,
     "timeDay": 760,
@@ -241,7 +242,7 @@
       "2026-07-21": 64,
       "2026-09-11": 17,
       "2026-10-13": 50,
-      "2026-12-18": 23
+      "2026-12-18": 17
     }
   },
   {
