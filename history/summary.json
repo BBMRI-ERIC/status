@@ -215,17 +215,17 @@
     "url": "https://samplelocator.bbmri.de",
     "icon": "https://icons.duckduckgo.com/ip3/samplelocator.bbmri.de.ico",
     "slug": "bbmri-de-sample-locator",
-    "status": "down",
+    "status": "up",
     "uptime": "99.37%",
-    "uptimeDay": "98.81%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "98.45%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.87%",
     "time": 1125,
-    "timeDay": 720,
-    "timeWeek": 1019,
+    "timeDay": 760,
+    "timeWeek": 1014,
     "timeMonth": 927,
-    "timeYear": 1093,
+    "timeYear": 1092,
     "dailyMinutesDown": {
       "2026-01-10": 18,
       "2026-03-06": 22,
@@ -241,7 +241,7 @@
       "2026-07-21": 64,
       "2026-09-11": 17,
       "2026-10-13": 50,
-      "2026-12-18": 17
+      "2026-12-18": 23
     }
   },
   {
