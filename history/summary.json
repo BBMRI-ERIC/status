@@ -104,22 +104,22 @@
     "url": "https://login.aai.lifescience-ri.eu/oidc/.well-known/openid-configuration",
     "icon": "https://lifescience-ri.eu/fileadmin/lifescience-ri/media/Images/login-grey-wide.jpg.png",
     "slug": "life-science-login",
-    "status": "down",
+    "status": "up",
     "uptime": "99.43%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.13%",
+    "uptimeWeek": "99.73%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.98%",
     "time": 1419,
-    "timeDay": 1418,
-    "timeWeek": 1266,
-    "timeMonth": 1269,
-    "timeYear": 1419,
+    "timeDay": 1531,
+    "timeWeek": 1314,
+    "timeMonth": 1282,
+    "timeYear": 1420,
     "dailyMinutesDown": {
       "2026-03-05": 26,
       "2026-03-16": 30,
       "2026-08-12": 25,
-      "2026-12-18": 0
+      "2026-12-18": 27
     }
   },
   {
@@ -226,7 +226,7 @@
     "timeDay": 760,
     "timeWeek": 1014,
     "timeMonth": 927,
-    "timeYear": 1092,
+    "timeYear": 1080,
     "dailyMinutesDown": {
       "2026-01-10": 18,
       "2026-03-06": 22,
