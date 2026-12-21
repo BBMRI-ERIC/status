@@ -1,7 +1,7 @@
 url: https://samplelocator.bbmri.de
-status: down
-code: 503
-responseTime: 677
-lastUpdated: 2026-12-21T09:56:28.360Z
+status: up
+code: 200
+responseTime: 1008
+lastUpdated: 2026-12-21T10:11:30.185Z
 startTime: 2023-12-14T13:11:32.743Z
 generator: Upptime <https://github.com/upptime/upptime>
