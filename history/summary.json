@@ -6,7 +6,7 @@
     "slug": "bbmri-eric",
     "status": "up",
     "uptime": "98.45%",
-    "uptimeDay": "57.70%",
+    "uptimeDay": "60.49%",
     "uptimeWeek": "81.98%",
     "uptimeMonth": "95.85%",
     "uptimeYear": "99.57%",
@@ -219,17 +219,17 @@
     "url": "https://samplelocator.bbmri.de",
     "icon": "https://icons.duckduckgo.com/ip3/samplelocator.bbmri.de.ico",
     "slug": "bbmri-de-sample-locator",
-    "status": "up",
+    "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "99.83%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.87%",
-    "time": 1124,
-    "timeDay": 1293,
-    "timeWeek": 1005,
-    "timeMonth": 943,
-    "timeYear": 1079,
+    "time": 1122,
+    "timeDay": 985,
+    "timeWeek": 981,
+    "timeMonth": 935,
+    "timeYear": 1078,
     "dailyMinutesDown": {
       "2026-01-10": 18,
       "2026-03-06": 22,
@@ -245,7 +245,8 @@
       "2026-07-21": 64,
       "2026-09-11": 17,
       "2026-10-13": 50,
-      "2026-12-18": 17
+      "2026-12-18": 17,
+      "2026-12-21": 1
     }
   },
   {
