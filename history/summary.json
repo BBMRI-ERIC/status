@@ -4,17 +4,17 @@
     "url": "https://www.bbmri-eric.eu",
     "icon": "https://icons.duckduckgo.com/ip3/www.bbmri-eric.eu.ico",
     "slug": "bbmri-eric",
-    "status": "down",
+    "status": "up",
     "uptime": "98.45%",
-    "uptimeDay": "99.02%",
-    "uptimeWeek": "81.84%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "81.83%",
     "uptimeMonth": "95.82%",
     "uptimeYear": "99.57%",
     "time": 2717,
-    "timeDay": 1826,
-    "timeWeek": 3405,
-    "timeMonth": 6107,
-    "timeYear": 2903,
+    "timeDay": 1819,
+    "timeWeek": 3228,
+    "timeMonth": 5991,
+    "timeYear": 2900,
     "dailyMinutesDown": {
       "2026-01-13": 22,
       "2026-01-19": 15,
@@ -33,7 +33,7 @@
       "2026-10-22": 54,
       "2026-12-20": 1071,
       "2026-12-19": 746,
-      "2026-12-24": 14
+      "2026-12-24": 15
     }
   },
   {
@@ -41,19 +41,19 @@
     "url": "https://negotiator.bbmri-eric.eu",
     "icon": "https://icons.duckduckgo.com/ip3/negotiator.bbmri-eric.eu.ico",
     "slug": "negotiator",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.51%",
-    "uptimeWeek": "99.93%",
+    "uptimeDay": "99.46%",
+    "uptimeWeek": "99.92%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 825,
-    "timeDay": 416,
-    "timeWeek": 759,
-    "timeMonth": 826,
+    "time": 826,
+    "timeDay": 543,
+    "timeWeek": 748,
+    "timeMonth": 821,
     "timeYear": 825,
     "dailyMinutesDown": {
-      "2026-12-24": 7
+      "2026-12-24": 8
     }
   },
   {
