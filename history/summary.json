@@ -6,9 +6,9 @@
     "slug": "bbmri-eric",
     "status": "down",
     "uptime": "98.40%",
-    "uptimeDay": "38.33%",
+    "uptimeDay": "37.93%",
     "uptimeWeek": "76.16%",
-    "uptimeMonth": "93.83%",
+    "uptimeMonth": "93.81%",
     "uptimeYear": "99.40%",
     "time": 2720,
     "timeDay": 2230,
@@ -33,7 +33,7 @@
       "2026-10-22": 54,
       "2026-12-20": 1071,
       "2026-12-19": 746,
-      "2026-12-26": 888
+      "2026-12-26": 894
     }
   },
   {
@@ -104,23 +104,23 @@
     "url": "https://login.aai.lifescience-ri.eu/oidc/.well-known/openid-configuration",
     "icon": "https://lifescience-ri.eu/fileadmin/lifescience-ri/media/Images/login-grey-wide.jpg.png",
     "slug": "life-science-login",
-    "status": "down",
+    "status": "up",
     "uptime": "99.44%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.87%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.97%",
-    "time": 1424,
-    "timeDay": 1400,
-    "timeWeek": 1309,
-    "timeMonth": 1322,
+    "time": 1422,
+    "timeDay": 1300,
+    "timeWeek": 1296,
+    "timeMonth": 1319,
     "timeYear": 1417,
     "dailyMinutesDown": {
       "2026-03-05": 26,
       "2026-03-16": 30,
       "2026-08-12": 25,
       "2026-12-18": 54,
-      "2026-12-26": 5
+      "2026-12-26": 11
     }
   },
   {
@@ -128,17 +128,17 @@
     "url": "https://perun.aai.lifescience-ri.eu",
     "icon": "https://perun.aai.lifescience-ri.eu/assets/img/perun.ico",
     "slug": "life-science-login-id-m-perun",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
-    "time": 1260,
-    "timeDay": 1511,
-    "timeWeek": 1061,
-    "timeMonth": 1130,
-    "timeYear": 1253,
+    "time": 1259,
+    "timeDay": 1159,
+    "timeWeek": 1029,
+    "timeMonth": 1119,
+    "timeYear": 1252,
     "dailyMinutesDown": {
       "2026-01-11": 41,
       "2026-01-22": 16,
@@ -146,7 +146,7 @@
       "2026-03-16": 30,
       "2026-03-24": 53,
       "2026-08-12": 23,
-      "2026-12-26": 0
+      "2026-12-26": 6
     }
   },
   {
