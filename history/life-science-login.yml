@@ -1,7 +1,7 @@
 url: https://login.aai.lifescience-ri.eu/oidc/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 1332
-lastUpdated: 2026-12-28T23:02:47.903Z
+responseTime: 1011
+lastUpdated: 2026-12-29T23:02:51.472Z
 startTime: 2025-11-11T12:41:03.307Z
 generator: Upptime <https://github.com/upptime/upptime>
