@@ -154,17 +154,17 @@
     "url": "https://locator.bbmri-eric.eu",
     "icon": "https://icons.duckduckgo.com/ip3/locator.bbmri-eric.eu.ico",
     "slug": "locator",
-    "status": "down",
+    "status": "up",
     "uptime": "92.86%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.77%",
     "uptimeYear": "89.89%",
-    "time": 731,
-    "timeDay": 551,
-    "timeWeek": 600,
-    "timeMonth": 635,
-    "timeYear": 723,
+    "time": 733,
+    "timeDay": 778,
+    "timeWeek": 670,
+    "timeMonth": 652,
+    "timeYear": 725,
     "dailyMinutesDown": {
       "2026-02-04": 985,
       "2026-02-03": 1440,
@@ -204,7 +204,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2026-12-21": 91,
-      "2026-12-29": 1
+      "2026-12-29": 9
     }
   },
   {
