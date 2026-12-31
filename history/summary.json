@@ -12,7 +12,7 @@
     "uptimeYear": "98.94%",
     "time": 2717,
     "timeDay": 1935,
-    "timeWeek": 1851,
+    "timeWeek": 1857,
     "timeMonth": 5900,
     "timeYear": 2888,
     "dailyMinutesDown": {
@@ -51,7 +51,7 @@
     "uptimeYear": "100.00%",
     "time": 825,
     "timeDay": 539,
-    "timeWeek": 562,
+    "timeWeek": 546,
     "timeMonth": 786,
     "timeYear": 817,
     "dailyMinutesDown": {}
@@ -154,17 +154,17 @@
     "url": "https://locator.bbmri-eric.eu",
     "icon": "https://icons.duckduckgo.com/ip3/locator.bbmri-eric.eu.ico",
     "slug": "locator",
-    "status": "up",
+    "status": "down",
     "uptime": "92.88%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.79%",
-    "uptimeYear": "90.21%",
-    "time": 732,
-    "timeDay": 506,
-    "timeWeek": 678,
-    "timeMonth": 649,
-    "timeYear": 724,
+    "uptimeYear": "90.30%",
+    "time": 731,
+    "timeDay": 415,
+    "timeWeek": 643,
+    "timeMonth": 640,
+    "timeYear": 723,
     "dailyMinutesDown": {
       "2026-02-04": 985,
       "2026-02-03": 1440,
@@ -201,7 +201,8 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2026-12-21": 91
+      "2026-12-21": 91,
+      "2026-12-31": 0
     }
   },
   {
@@ -253,7 +254,7 @@
     "time": 1070,
     "timeDay": 1347,
     "timeWeek": 1317,
-    "timeMonth": 1300,
+    "timeMonth": 1311,
     "timeYear": 1093,
     "dailyMinutesDown": {
       "2026-02-11": 40,
